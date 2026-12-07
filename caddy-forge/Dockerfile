@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.24-2026.11.0
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 
 # The web server ships as a ready-made binary, so a plain setup starts at once: upstream Caddy plus the two
 # plugins of the admin UI, compiled below on the build machine for the target architecture. The Go toolchain
