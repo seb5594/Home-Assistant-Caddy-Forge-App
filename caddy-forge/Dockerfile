@@ -7,12 +7,12 @@ ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 ARG CADDY_VERSION=2.11.9
 ARG ADMIN_UI_REF=v0.0.0-20260306083403-616d1e779392
 ARG REPLACE_RESPONSE_REF=v0.0.0-20250618171559-80962887e4c6
-# renovate: datasource=repology depName=alpine_3_24/xcaddy
-ARG XCADDY_VERSION=0.4.6-r0
-# renovate: datasource=repology depName=alpine_3_24/go
-ARG GO_VERSION=1.26.11-r0
-# renovate: datasource=repology depName=alpine_3_24/git
-ARG GIT_VERSION=2.54.1-r0
+# renovate: datasource=repology depName=alpine_3_25/xcaddy
+ARG XCADDY_VERSION=0.4.7-r0
+# renovate: datasource=repology depName=alpine_3_25/go
+ARG GO_VERSION=1.27.4-r0
+# renovate: datasource=repology depName=alpine_3_25/git
+ARG GIT_VERSION=2.56.1-r0
 
 # ------------------------------------------------------------------------------
 # Stage 1: compile Caddy. It runs on the build machine's own architecture and cross-compiles (plain Go,
