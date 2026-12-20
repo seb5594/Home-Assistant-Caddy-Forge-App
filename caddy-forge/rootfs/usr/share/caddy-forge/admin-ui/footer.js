@@ -15,12 +15,12 @@
   var STRINGS = {
     en: {
       accent: 'Accent', auto: 'Auto', autoTitle: 'Back to the default', custom: 'Custom colour', preset: 'Preset', theme: 'Home Assistant theme',
-      creditBefore: 'Application developed by seb5594 (Sebastian Schmidt) - Made with ', creditAfter: ' in Germany',
+      creditBefore: 'The application was developed by seb5594.', creditAfter: '',
       more: 'More Home Assistant Apps', support: 'Support my work ☕', site: 'Site', siteTitle: 'Open the site'
     },
     de: {
       accent: 'Akzent', auto: 'Auto', autoTitle: 'Zurück zum Standard', custom: 'Eigene Farbe', preset: 'Vorgabe', theme: 'Home-Assistant-Theme',
-      creditBefore: 'Anwendung entwickelt von seb5594 (Sebastian Schmidt) – Mit ', creditAfter: ' in Deutschland gemacht',
+      creditBefore: 'Die Anwendung wurde von seb5594 entwickelt.', creditAfter: '',
       more: 'Weitere Home-Assistant-Apps', support: 'Unterstütze meine Arbeit ☕', site: 'Seite', siteTitle: 'Seite öffnen'
     }
   };
