@@ -3,8 +3,8 @@
 // loaded and put back if the app drops it.
 (function () {
   var REPOSITORY = 'https://github.com/seb5594/Home-Assistant-Caddy-Forge-App';
-  var APPS = 'https://github.com/seb5594/Home-Assistant-Apps';
-  var SUPPORT = 'https://paypal.me/seb5594';
+  var APPS = 'https://github.com/seb5594/Home-Assistant-Hub';
+  var SUPPORT = 'https://PayPal.me/seb5594';
   var DEFAULT_ACCENT = '#4fc3f7';
   var STORAGE_KEY = 'forge-accent';
 
@@ -179,15 +179,13 @@
     footer.id = 'forge-footer';
     footer.appendChild(accentRow());
 
-    var credit = link('forge-credit', REPOSITORY, t('creditBefore'));
-    credit.appendChild(element('span', 'forge-heart', '♥'));
-    credit.appendChild(document.createTextNode(t('creditAfter')));
-    footer.appendChild(credit);
-
     var actions = element('div', 'forge-actions');
-    actions.appendChild(link('forge-link', APPS, t('more')));
-    actions.appendChild(link('forge-link', SUPPORT, t('support')));
+    actions.appendChild(link('forge-link', APPS, 'Take a look at my other Home Assistant Projects!'));
+    actions.appendChild(link('forge-link', SUPPORT, '☕ Support my work 🍺'));
     footer.appendChild(actions);
+
+    footer.appendChild(link('forge-credit', REPOSITORY, 'Application developed by seb5594 (Sebastian Schmidt)'));
+    footer.appendChild(link('forge-credit', 'https://github.com/seb5594', 'Made with ❤️‍🔥 in Germany 🇩🇪'));
     return footer;
   }
 
