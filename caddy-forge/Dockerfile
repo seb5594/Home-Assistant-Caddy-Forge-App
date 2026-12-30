@@ -10,7 +10,7 @@ ARG REPLACE_RESPONSE_REF=v0.0.0-20250618171559-80962887e4c6
 # renovate: datasource=repology depName=alpine_3_25/xcaddy
 ARG XCADDY_VERSION=0.4.7-r0
 # renovate: datasource=repology depName=alpine_3_25/go
-ARG GO_VERSION=1.27.4-r0
+ARG GO_VERSION=1.27.5-r0
 # renovate: datasource=repology depName=alpine_3_25/git
 ARG GIT_VERSION=2.56.1-r0
 
