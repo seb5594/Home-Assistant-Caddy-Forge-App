@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.1
+
+- 🔧 Rebuild all five architectures on Home Assistant Base 2026.12.0 (Alpine 3.25), with the updated Go toolchain and shared footer.
+
 ## 2026.11.21.10
 
 - 🐛 The links of the upstream page no longer carry the internal port 8080: the ports Caddy listens on for HTTP and HTTPS stand for the usual 80 and 443 outside, so the address is the one you type.

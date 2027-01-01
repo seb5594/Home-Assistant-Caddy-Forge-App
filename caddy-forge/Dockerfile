@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25-2026.12.0
 
 # The web server ships as a ready-made binary, so a plain setup starts at once: upstream Caddy plus the two
 # plugins of the admin UI, compiled below on the build machine for the target architecture. The Go toolchain
@@ -64,7 +64,7 @@ ENV GOTOOLCHAIN=auto \
     FORGE_ADMIN_UI_REF=${ADMIN_UI_REF} \
     FORGE_REPLACE_RESPONSE_REF=${REPLACE_RESPONSE_REF}
 
-ARG BUILD_VERSION=2026.11.21.10
+ARG BUILD_VERSION=2027.1.1
 ARG BUILD_ARCH=amd64
 ENV APP_VERSION=${BUILD_VERSION}
 LABEL io.hass.version="${BUILD_VERSION}" \
